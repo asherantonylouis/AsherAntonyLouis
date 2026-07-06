@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Asher Antony Louis 👋
 
-<!--
-**asherantonylouis/AsherAntonyLouis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student with a passion for Artificial Intelligence, Natural Language Processing, and Full-Stack Development. I enjoy building practical software that solves real-world problems, from AI-powered applications to backend systems and automation tools. I'm always exploring new technologies and continuously improving my development skills. :contentReference[oaicite:0]{index=0}
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+### Programming Languages
+- Python
+- SQL
+- Java (Basics)
+
+### AI / Machine Learning
+- BERT (Sentence-Transformers)
+- spaCy
+- RAG
+- Google Gemini API
+- Cosine Similarity
+- Vector Databases
+
+### Backend & Frameworks
+- FastAPI
+- LangChain
+- JWT
+
+### Databases
+- MySQL
+- PostgreSQL
+
+### Tools
+- Git
+- GitHub
+
+### Soft Skills
+- Communication
+- Problem Solving
+- Teamwork
+- Time Management
