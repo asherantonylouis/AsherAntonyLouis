@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm a Computer Science Engineering student with a passion for Artificial Intelligence, Natural Language Processing, and Full-Stack Development. I enjoy building practical software that solves real-world problems, from AI-powered applications to backend systems and automation tools. I'm always exploring new technologies and continuously improving my development skills. :contentReference[oaicite:0]{index=0}
+I'm a Computer Science Engineering student with a passion for Artificial Intelligence, Natural Language Processing, and Full-Stack Development. I enjoy building practical software that solves real-world problems, from AI-powered applications to backend systems and automation tools. I'm always exploring new technologies and continuously improving my development skills.
 
 ## Skills
 
